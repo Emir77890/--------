@@ -45,26 +45,57 @@
     a:hover {
         text-decoration: underline;
     }
+    .gallery  {
+      top: 100px;
+      position: fixed;
+      right: 20px;
+      font-size: 100px;
+    }
+    .card {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .dinoz {
+      font-size: 90px;
+    }
+    .biri {
+        font-size: 90px;
+    }
+    .zvezda {
+        font-size: 90px;
+    }
+    .radug {
+        font-size: 90px;
+    }
 </style>
 </head>
 <body>
-
+ <div>
 <header>
     <h1>Chrome Dino — история культовой игры</h1>
 </header>
-
+  <div class="card">
 <section>
     <h2>О игре</h2>
     <p>Игра идет как сайт я ее создал не в гугле а как сайт но пока что игра не работает на телефон но я пытаюсь это исправить с низу я оставлю ссылку на игру что бы поиграть</p>
     <img src="https://upload.wikimedia.org/wikipedia/en/5/55/Chrome_Dino_non-blocking_error_page.png" alt="">
-    <p> https://emir77890.github.io/hvh/</p>
+    <p> https://emir77890.github.io/hvh/</p> 
 </section>
-
+<div class="dinoz">
+🦖
+</div>
+</div>
+<div class="biri">
+    🌿
+</div>
 <section>
     <h2>Кто создал игру?</h2>
     <p>Игра была создана в <strong> Июнь 2025 года</strong> командой IT-Java skript :Школа прогромирование <strong>Кочиев Эмир</strong> (Kochiev Emir)</p>
 </section>
-
+ <div class="zvezda">
+ ⭐
+ </div>
 <section>
     <h2>Как играть?</h2>
     <ul>
@@ -73,7 +104,9 @@
         <li>Управление: пробел или стрелка вверх — прыжок, стрелка вниз — пригнуться.</li>
     </ul>
 </section>
-
+  <div class="radug">
+  🌈
+  </div>
 <section>
     <h2>Интересные факты</h2>
     <ul>
@@ -84,212 +117,19 @@
 
 <footer style="text-align:center; padding:10px; font-size:14px; background:#eee;">
     &copy; 
+   
 </footer>
 
-  <style>
-    :root{
-      --bg:#f6fbff;
-      --card:#ffffff;
-      --accent:#7dd3fc;
-      --muted:#64748b;
-      --shadow: 0 8px 24px rgba(17,24,39,0.06);
-      --radius:18px;
-    }
-    *{box-sizing:border-box}
-    html,body{height:100%;}
-    body{
-      margin:0;
-      font-family:Inter,system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial;
-      background:linear-gradient(180deg,var(--bg),#eaf8ff);
-      color:#0f172a;
-      -webkit-font-smoothing:antialiased;
-      -moz-osx-font-smoothing:grayscale;
-      line-height:1.4;
-      padding:40px 20px;
-    }
+  </div>
+  <div class="gallery"> 
+     <div class="mini"></div>
+      <div class="mini"></div>
+      <div class="mini"></div>
+      <div class="mini"></div>
+      <div class="mini">🍃</div>
+      <div class="mini">🎈</div>
 
-    .container{max-width:1100px;margin:0 auto}
-
-    header{
-      display:flex;align-items:center;justify-content:space-between;
-      gap:20px;margin-bottom:28px;
-    }
-    .brand{display:flex;align-items:center;gap:14px}
-    .logo{
-      width:72px;height:72px;display:grid;place-items:center;border-radius:16px;background:linear-gradient(135deg,var(--accent),#60a5fa);box-shadow:var(--shadow);
-    }
-    .logo svg{width:54px;height:54px}
-    h1{font-size:20px;margin:0}
-    p.lead{margin:0;color:var(--muted)}
-
-    main{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:start}
-
-    /* LEFT - hero and sections */
-    .card{background:var(--card);border-radius:var(--radius);padding:20px;box-shadow:var(--shadow)}
-
-    .hero{padding:28px;display:flex;gap:22px;align-items:center}
-    .hero-text{flex:1}
-    .hero h2{margin:0 0 8px;font-size:28px}
-    .hero p{margin:0 0 14px;color:var(--muted)}
-    .btn{display:inline-block;padding:10px 16px;border-radius:12px;background:linear-gradient(90deg,#06b6d4,#60a5fa);color:white;text-decoration:none;font-weight:600}
-
-    /* Dinosaur SVG container */
-    .dino-wrap{width:220px;height:160px;display:flex;align-items:center;justify-content:center}
-    /* Simple walking animation */
-    .dino{transform-origin:50% 70%}
-    .dino .leg{animation:leg 0.9s infinite ease-in-out}
-    .dino .leg.right{animation-delay:0.45s}
-    .dino .tail{transform-origin:10% 50%;animation:tail 1.4s infinite ease-in-out}
-    .dino .eye{animation:blink 5s infinite}
-
-    @keyframes leg{
-      0%{transform:rotate(0deg)}
-      50%{transform:rotate(16deg)}
-      100%{transform:rotate(0deg)}
-    }
-    @keyframes tail{
-      0%{transform:rotate(0deg)}
-      50%{transform:rotate(-12deg)}
-      100%{transform:rotate(0deg)}
-    }
-    @keyframes blink{
-      0%,95%,100%{transform:scaleY(1)}
-      96%,99%{transform:scaleY(0.05)}
-    }
-
-    /* Right column */
-    .info{position:sticky;top:28px}
-    .stats{display:flex;gap:12px;margin-top:12px}
-    .stat{flex:1;background:linear-gradient(180deg,#fff,#f8feff);padding:12px;border-radius:12px;text-align:center}
-    .stat b{display:block;font-size:18px}
-    .muted{color:var(--muted);font-size:13px}
-
-    /* Gallery */
-    .gallery{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:12px}
-    .mini{background:linear-gradient(180deg,#fff,#f6fbff);padding:10px;border-radius:10px;display:grid;place-items:center}
-
-    /* Facts */
-    ul.facts{padding-left:20px;margin:0}
-    footer{margin-top:18px;text-align:center;color:var(--muted);font-size:13px}
-
-    /* Responsive */
-    @media (max-width:980px){main{grid-template-columns:1fr} .dino-wrap{width:180px;height:120px}}
-
-  </style>
-</head>
-<body>
-  <div class="container">
-    <header>
-      <div class="brand">
-        <div class="logo" aria-hidden>
-          <!-- cute dino icon -->
-          <svg viewBox="0 0 64 64" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <circle cx="32" cy="32" r="30" fill="white" opacity="0.06"/>
-            <path d="M18 38c0-6 6-14 14-14s14 8 14 14v6H18v-6z" fill="#22c55e"/>
-            <circle cx="28" cy="30" r="2" fill="#05264a"/>
-          </svg>
-        </div>
-        <div>
-          <h1>Динозаврик</h1>
-          <p class="lead">Весёлый одностраничный сайт о маленьком динозаврике</p>
-        </div>
-      </div>
-      <nav aria-label="Главное меню">
-        <a href="#about" class="muted">О динозаврике</a>
-      </nav>
-    </header>
-
-    <main>
-      <section>
-        <article class="card hero" aria-labelledby="hero-title">
-          <div class="hero-text">
-            <h2 id="hero-title">Привет! Я — Дино 🦖</h2>
-            <p>Прыгучий и дружелюбный динозаврик, который любит играть, узнавать новое и разгадывать загадки. На этом сайте</p>
-            <a class="btn" href="#facts">Узнать факты</a>
-          </div>
-          <div class="dino-wrap" aria-hidden>
-            <!-- Inline SVG динозаврика с простыми анимациями -->
-            <svg class="dino" viewBox="0 0 220 150" xmlns="http://www.w3.org/2000/svg">
-              <!-- body -->
-              <g transform="translate(20,10)">
-                <ellipse cx="90" cy="70" rx="70" ry="44" fill="#34d399"/>
-                <!-- back spikes -->
-                <path d="M35 48 L20 30 L32 28 L45 45 Z" fill="#059669"/>
-                <path d="M55 40 L42 20 L54 18 L68 38 Z" fill="#059669"/>
-                <path d="M80 30 L66 12 L78 8 L94 30 Z" fill="#059669"/>
-                <!-- tail -->
-                <g class="tail">
-                  <path d="M10 70 C-20 60, -20 50, 30 68" fill="#34d399"/>
-                </g>
-                <!-- legs -->
-                <g transform="translate(40,92)">
-                  <g class="leg left">
-                    <rect x="0" y="0" width="18" height="26" rx="8" fill="#059669"/>
-                  </g>
-                  <g transform="translate(36,0)" class="leg right">
-                    <rect x="0" y="0" width="18" height="26" rx="8" fill="#059669"/>
-                  </g>
-                </g>
-                <!-- head -->
-                <g transform="translate(140,28)">
-                  <circle cx="30" cy="18" r="22" fill="#34d399"/>
-                  <circle class="eye" cx="24" cy="14" r="3" fill="#05264a"/>
-                  <circle cx="36" cy="24" r="2" fill="#05264a"/>
-                  <path d="M20 30 Q30 36 40 30" stroke="#05264a" stroke-width="2" fill="none" stroke-linecap="round"/>
-                </g>
-              </g>
-            </svg>
-          </div>
-        </article>
-
-        <article id="about" class="card" style="margin-top:18px">
-          <h3>О сайте</h3>
-          <p>Это минимальный шаблон одностраничного сайта, сделанный только на HTML и CSS. Его удобно редактировать, переносить и дополнять — добавляй свои картинки, тексты и игры!</p>
-          <h4 id="facts" style="margin-top:12px">Интересные факты</h4>
-          <ul class="facts">
-            <li>Динозаврики в этом сайте выдуманные — но выглядят дружелюбно.</li>
-            <li>Анимация сделана только с помощью CSS и SVG.</li>
-            <li>Максимально адаптивный — подстраивается под мобильные экраны.</li>
-          </ul>
-        </article>
-
-        <article class="card" style="margin-top:18px">
-          <h3>Галерея</h3>
-          <div class="gallery" aria-hidden>
-            <div class="mini">🦖</div>
-            <div class="mini">🌿</div>
-            <div class="mini">⭐</div>
-            <div class="mini">🌈</div>
-            <div class="mini">🍃</div>
-            <div class="mini">🎈</div>
-          </div>
-        </article>
-
-      </section>
-
-      <aside class="info">
-        <div class="card">
-          <h4>Коротко обо мне</h4>
-          <p class="muted">Динозаврик — герой этого сайта. Любит приключения и новых друзей.</p>
-          <div class="stats">
-            <div class="stat"><b>1</b><span class="muted">дружок</span></div>
-            <div class="stat"><b>100%</b><span class="muted">веселья</span></div>
-            <div class="stat"><b>0</b><span class="muted">злости</span></div>
-          </div>
-          <div style="margin-top:12px">
-            <a class="btn" href="#" aria-label="Играть">Поиграть</a>
-          </div>
-        </div>
-
-        <div class="card" style="margin-top:12px">
-          <p style="margin:8px 0 0"><a href="#" class="muted">Напиши, что хочешь</a></p>
-        </div>
-
-        <footer class="card" style="margin-top:12px">
-          <small>© Динозаврик — сделано с любовью</small>
-        </footer>
-      </aside>
-    </main>
+    
   </div>
 </body>
 </html>
